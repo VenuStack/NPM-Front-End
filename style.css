@@ -10,6 +10,16 @@ body {
     width: 100%;
     background-color: #ffffff;
     color: #333333;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #f5f5f5;
+}
+
+button {
+    font: inherit;
 }
 
 header {
@@ -47,6 +57,41 @@ header {
 .dark-mode-toggle {
     display: flex;
     align-items: center;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+body.dark-mode .nav-link,
+body.dark-mode .btn-signin,
+body.dark-mode .btn-signup,
+body.dark-mode .hero-title,
+body.dark-mode .hero-subheading,
+body.dark-mode .section-content h2,
+body.dark-mode .column h3,
+body.dark-mode .doc-card h2,
+body.dark-mode .footer-npm-logo,
+body.dark-mode .footer-github-logo {
+    color: #f5f5f5;
+}
+
+body.dark-mode .top-nav,
+body.dark-mode header,
+body.dark-mode .open-source-section,
+body.dark-mode footer,
+body.dark-mode .doc-section {
+    background-color: #1a1a1a;
+    border-color: #2d2d2d;
+}
+
+body.dark-mode .btn-signup {
+    border-color: #f5f5f5;
+}
+
+body.dark-mode .btn-search,
+body.dark-mode .btn-primary {
+    color: #121212;
 }
 
 /* Main Navigation Bar */
@@ -318,6 +363,42 @@ header {
     background-color: #ffffff;
 }
 
+.doc-section {
+    padding: 40px 20px 80px;
+    background: #ffffff;
+}
+
+.doc-card {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px;
+    border: 1px solid #e5e5e5;
+    border-radius: 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #fff7f7, #fffdf7);
+}
+
+.doc-card h2 {
+    font-size: 28px;
+    margin-bottom: 14px;
+    color: #231f20;
+}
+
+.doc-card p {
+    color: #666666;
+    margin-bottom: 20px;
+}
+
+.doc-link {
+    text-decoration: none;
+    color: #cb3837;
+    font-weight: 700;
+}
+
+.doc-link:hover {
+    text-decoration: underline;
+}
+
 .orb-container {
     margin-bottom: 30px;
 }
@@ -354,6 +435,14 @@ footer{
     border-top:1px solid #e5e5e5;
     padding:70px 0;
     background:#fff;
+}
+
+body.dark-mode .column a,
+body.dark-mode .doc-card p,
+body.dark-mode .section-content p,
+body.dark-mode .hero-subtitle,
+body.dark-mode .hero-text {
+    color: #d6d6d6;
 }
 
 .footer-container{

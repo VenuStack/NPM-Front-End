@@ -12,31 +12,33 @@
     <header>
         <div class="top-nav">
             <div class="nav-left">
-                <a href="#" class="nav-link dark-mode-toggle">
+                <button type="button" id="themeToggle" class="nav-link dark-mode-toggle" aria-label="Toggle dark mode" aria-pressed="false">
                     <svg aria-hidden="true" focusable="false" class="octicon octicon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor"><path d="M9.598 1.591a.749.749 0 0 1 .785-.175 7.001 7.001 0 1 1-8.967 8.967.75.75 0 0 1 .961-.96 5.5 5.5 0 0 0 7.046-7.046.75.75 0 0 1 .175-.786Zm1.616 1.945a7 7 0 0 1-7.678 7.678 5.499 5.499 0 1 0 7.678-7.678Z"></path></svg>
-                </a>
-                <a href="#about" class="nav-link">Pro</a>
-                <a href="#support" class="nav-link">Teams</a>
-                <a href="#company" class="nav-link">Pricing</a>
-                <a href="#terms" class="nav-link">Documentation</a>
-                <a href="#support" class="nav-link">Status</a>
+                </button>
+                <a href="https://www.npmjs.com/products/pro" class="nav-link" target="_blank" rel="noreferrer">Pro</a>
+                <a href="https://www.npmjs.com/teams" class="nav-link" target="_blank" rel="noreferrer">Teams</a>
+                <a href="https://www.npmjs.com/pricing" class="nav-link" target="_blank" rel="noreferrer">Pricing</a>
+                <a href="https://docs.npmjs.com/" class="nav-link" target="_blank" rel="noreferrer">Documentation</a>
+                <a href="https://status.npmjs.com/" class="nav-link" target="_blank" rel="noreferrer">Status</a>
             </div>
         </div>
 
         <div class="main-nav">
             <div class="logo-container">
-                <svg class="npm-logo" viewBox="0 0 780 250" aria-hidden="true"><path fill="#231F20" d="M240,250h100v-50h100V0H240V250z M340,50h50v100h-50V50z M480,0v200h100V50h50v150h50V50h50v150h50V0H480z M0,200h100V50h50v150h50V0H0V200z"></path></svg>
+                <a href="https://www.npmjs.com/" target="_blank" rel="noreferrer" aria-label="npm home">
+                    <svg class="npm-logo" viewBox="0 0 780 250" aria-hidden="true"><path fill="#231F20" d="M240,250h100v-50h100V0H240V250z M340,50h50v100h-50V50z M480,0v200h100V50h50v150h50V50h50v150h50V0H480z M0,200h100V50h50v150h50V0H0V200z"></path></svg>
+                </a>
             </div>
-            <form class="search-bar">
+            <form class="search-bar" action="https://www.npmjs.com/search" method="get" target="_blank">
                 <div class="search-input-wrapper">
                     <svg class="search-icon" viewBox="0 0 16 16" width="18" height="18" fill="#757575"><path d="M11.5 7a4.499 4.499 0 1 1-8.998 0A4.499 4.499 0 0 1 11.5 7Zm-.82 4.74a6 6 0 1 1 1.06-1.06l3.04 3.04a.75.75 0 1 1-1.06 1.06l-3.04-3.04Z"></path></svg>
-                    <input type="text" placeholder="Search packages" aria-label="Search packages">
+                    <input type="text" name="q" placeholder="Search packages" aria-label="Search packages" autocomplete="off">
                 </div>
                 <button type="submit" class="btn-search">Search</button>
             </form>
             <div class="auth-buttons">
-                <a href="#" class="btn-signup">Sign Up</a>
-                <a href="#" class="btn-signin">Sign In</a>
+                <a href="https://www.npmjs.com/signup" class="btn-signup" target="_blank" rel="noreferrer">Sign Up</a>
+                <a href="https://www.npmjs.com/login" class="btn-signin" target="_blank" rel="noreferrer">Sign In</a>
             </div>
         </div>
     </header>
@@ -51,13 +53,13 @@
                 <p class="hero-text">Get started today for free, or step up to npm Pro to enjoy a premium JavaScript development experience, with features like private packages.</p>
                 
                 <div class="hero-cta">
-                    <a href="#" class="btn-primary">Sign up for free</a>
-                    <a href="#" class="btn-secondary">Learn about Pro</a>
+                    <a href="https://www.npmjs.com/signup" class="btn-primary" target="_blank" rel="noreferrer">Sign up for free</a>
+                    <a href="https://www.npmjs.com/products/pro" class="btn-secondary" target="_blank" rel="noreferrer">Learn about Pro</a>
                 </div>
             </div>
         </section>
 
-        <section class="open-source-section">
+        <section class="open-source-section" id="company">
             <div class="orb-container">
                 <img id="img1" src="./ck3uwed1cmso79y74pjugy10f-gak-2x.png" alt="npm Fluid Gradient Element" style="height: 100px; width: auto;">
             </div>
@@ -67,6 +69,14 @@
             </div>
         </section>
     </main>
+
+    <section class="doc-section" id="terms">
+        <div class="doc-card">
+            <h2>Developer docs & policies</h2>
+            <p>Everything you need to ship confidently with npm tools, packages, and policies.</p>
+            <a href="https://docs.npmjs.com/" class="doc-link" target="_blank" rel="noreferrer">Open documentation</a>
+        </div>
+    </section>
 <footer id="support">
 
     <div class="footer-container">
@@ -99,10 +109,10 @@
 
                 <h3>Support</h3>
 
-                <a href="#">Help</a>
-                <a href="#">Advisories</a>
-                <a href="#">Status</a>
-                <a href="#">Contact npm</a>
+                <a href="https://docs.npmjs.com/" target="_blank" rel="noreferrer">Help</a>
+                <a href="https://github.com/npm/cli/security/advisories" target="_blank" rel="noreferrer">Advisories</a>
+                <a href="https://status.npmjs.com/" target="_blank" rel="noreferrer">Status</a>
+                <a href="https://www.npmjs.com/contact" target="_blank" rel="noreferrer">Contact npm</a>
 
             </div>
 
@@ -111,9 +121,9 @@
 
                 <h3>Company</h3>
 
-                <a href="#">About</a>
-                <a href="#">Blog</a>
-                <a href="#">Press</a>
+                <a href="https://www.npmjs.com/about" target="_blank" rel="noreferrer">About</a>
+                <a href="https://blog.npmjs.com/" target="_blank" rel="noreferrer">Blog</a>
+                <a href="https://www.npmjs.com/press" target="_blank" rel="noreferrer">Press</a>
 
             </div>
 
@@ -122,10 +132,10 @@
 
                 <h3>Terms & Policies</h3>
 
-                <a href="#">Policies</a>
-                <a href="#">Terms of Use</a>
-                <a href="#">Code of Conduct</a>
-                <a href="#">Privacy</a>
+                <a href="https://www.npmjs.com/policies" target="_blank" rel="noreferrer">Policies</a>
+                <a href="https://www.npmjs.com/policies/terms" target="_blank" rel="noreferrer">Terms of Use</a>
+                <a href="https://www.npmjs.com/policies/conduct" target="_blank" rel="noreferrer">Code of Conduct</a>
+                <a href="https://www.npmjs.com/policies/privacy" target="_blank" rel="noreferrer">Privacy</a>
 
             </div>
 
@@ -134,6 +144,15 @@
     </div>
 
 </footer>
+
+<script>
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle?.addEventListener('click', () => {
+        document.body.classList.toggle('dark-mode');
+        const isDark = document.body.classList.contains('dark-mode');
+        themeToggle.setAttribute('aria-pressed', String(isDark));
+    });
+</script>
 
 </body>
 </html>
